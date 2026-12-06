@@ -1,0 +1,12 @@
+{
+  "owner": {
+    "username": "nammakaruna",
+    "email": "nammakaruna@gmail.com"
+  },
+  "records": {
+    "NS": [
+      "howard.ns.cloudflare.com",
+      "maeve.ns.cloudflare.com"
+    ]
+  }
+}
